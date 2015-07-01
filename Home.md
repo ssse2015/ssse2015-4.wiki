@@ -19,7 +19,7 @@ This game will raise peoples' awareness about the project. There will be links t
 ## Try out our mobile web site
 
 ## Pic of our persona
-
+![](http://s29.postimg.org/nuzh1bclz/Persona.jpg)
 ## Pics of our design
 
 ## Presentation 
